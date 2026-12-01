@@ -1,6 +1,6 @@
-# Verification (2026-10-19 .. 2026-11-29)
+# Verification (2026-10-19 .. 2026-11-30)
 
-Generated: 2026-11-30T07:16:35+09:00
+Generated: 2026-12-01T15:03:50+09:00
 
 ## By stadium (candidates = last pre-deadline decision, 100 JPY per ticket)
 
@@ -8,8 +8,8 @@ Generated: 2026-11-30T07:16:35+09:00
 |---|---|---|---|---|---|---|---|---|---|---|
 | Tokuyama | 258 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2365 / 2.1519 (n=258) |
 | Ashiya | 240 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.307 / 2.1695 (n=240) |
-| Omura | 321 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2985 / 2.1925 (n=321) |
-| Total | 819 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2814 / 2.173 (n=819) |
+| Omura | 333 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2895 / 2.184 (n=333) |
+| Total | 831 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2781 / 2.1698 (n=831) |
 
 ## Rule applied with closing odds (reference)
 
@@ -19,19 +19,19 @@ The decision rule applied after the fact with closing odds. Closing odds are not
 |---|---|---|---|---|---|---|
 | Tokuyama | 189 | 330 | 18 | 9.5 | 87.5 | 174.7 |
 | Ashiya | 190 | 342 | 20 | 10.5 | 84.7 | 178.4 |
-| Omura | 236 | 397 | 21 | 8.9 | 80.9 | 182.6 |
-| Total | 615 | 1069 | 59 | 9.6 | 84.2 | 178.8 |
+| Omura | 246 | 414 | 23 | 9.3 | 87.3 | 182.5 |
+| Total | 625 | 1086 | 61 | 9.8 | 86.6 | 178.9 |
 
 ## Probability calibration (all combinations)
 
 | Probability band | N | Mean predicted | Observed |
 |---|---|---|---|
-| (0.0, 0.02] | 7463 | 0.010 | 0.007 |
-| (0.02, 0.05] | 3887 | 0.034 | 0.027 |
-| (0.05, 0.1] | 2460 | 0.074 | 0.072 |
-| (0.1, 0.15] | 1273 | 0.126 | 0.135 |
-| (0.15, 0.2] | 675 | 0.170 | 0.196 |
-| (0.2, 0.3] | 540 | 0.235 | 0.278 |
+| (0.0, 0.02] | 7562 | 0.010 | 0.007 |
+| (0.02, 0.05] | 3960 | 0.034 | 0.026 |
+| (0.05, 0.1] | 2491 | 0.074 | 0.073 |
+| (0.1, 0.15] | 1292 | 0.127 | 0.135 |
+| (0.15, 0.2] | 685 | 0.170 | 0.196 |
+| (0.2, 0.3] | 548 | 0.235 | 0.279 |
 | (0.3, 0.5] | 81 | 0.335 | 0.370 |
 | (0.5, 1.0] | 1 | 0.636 | 0.000 |
 
@@ -44,6 +44,6 @@ Lower log-loss is better. Market = closing odds inverted and normalised. Small s
 | Favourite trio, 1 ticket (top win prob 30-40%, gap >= 20%) | 2026-11-20 | 5 | 5 | 2 | 220.0 | — | 145.2% (n=61) / 143.0% (n=64) |
 | Top-3 by P(top-3) box, 1 ticket (top win prob 30-40%, gap >= 20%) | 2026-11-20 | 5 | 5 | 1 | 126.0 | — | 131.5% (n=61) / 115.5% (n=64) |
 | Omura only: top-3 by P(top-3) box, 1 ticket (top win prob 20-30%) | 2026-11-20 | 7 | 7 | 2 | 114.3 | — | 100.6% (n=65) / 103.5% (n=60) |
-| Win bet on the model's top boat when it is not the market favourite | 2026-11-20 | 52 | 52 | 17 | 103.5 | 55.2–156.4 | 115.7% (n=524) / 125.2% (n=409) |
+| Win bet on the model's top boat when it is not the market favourite | 2026-11-20 | 54 | 54 | 18 | 106.5 | 60.6–160.2 | 115.7% (n=524) / 125.2% (n=409) |
 
 A strategy counts as confirmed only if its ROI stays above 100% on new races with the lower CI bound above 100% (needs several hundred races).

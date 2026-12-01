@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30T07:16:35+09:00",
- "period": "2026-10-19 .. 2026-11-29",
+ "generated_at": "2026-12-01T15:03:50+09:00",
+ "period": "2026-10-19 .. 2026-11-30",
  "by_stadium": {
   "18": {
    "races": 258,
@@ -53,8 +53,8 @@
    ]
   },
   "24": {
-   "races": 321,
-   "model_log_loss": 2.2985,
+   "races": 333,
+   "model_log_loss": 2.2895,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -64,22 +64,22 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 236,
-    "tickets": 397,
-    "hits": 21,
-    "hit_rate": 8.9,
-    "roi": 80.9,
-    "mean_expected_return": 182.6
+    "candidate_races": 246,
+    "tickets": 414,
+    "hits": 23,
+    "hit_rate": 9.3,
+    "roi": 87.3,
+    "mean_expected_return": 182.5
    },
-   "market_compared_races": 321,
+   "market_compared_races": 333,
    "log_loss_model_vs_market": [
-    2.2985,
-    2.1925
+    2.2895,
+    2.184
    ]
   },
   "all": {
-   "races": 819,
-   "model_log_loss": 2.2814,
+   "races": 831,
+   "model_log_loss": 2.2781,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -89,56 +89,56 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 615,
-    "tickets": 1069,
-    "hits": 59,
-    "hit_rate": 9.6,
-    "roi": 84.2,
-    "mean_expected_return": 178.8
+    "candidate_races": 625,
+    "tickets": 1086,
+    "hits": 61,
+    "hit_rate": 9.8,
+    "roi": 86.6,
+    "mean_expected_return": 178.9
    },
-   "market_compared_races": 819,
+   "market_compared_races": 831,
    "log_loss_model_vs_market": [
-    2.2814,
-    2.173
+    2.2781,
+    2.1698
    ]
   }
  },
  "calibration": [
   {
    "bin": "(0.0, 0.02]",
-   "n": 7463,
+   "n": 7562,
    "predicted": 0.0101,
-   "observed": 0.0071
+   "observed": 0.007
   },
   {
    "bin": "(0.02, 0.05]",
-   "n": 3887,
+   "n": 3960,
    "predicted": 0.034,
-   "observed": 0.0268
+   "observed": 0.0265
   },
   {
    "bin": "(0.05, 0.1]",
-   "n": 2460,
+   "n": 2491,
    "predicted": 0.0739,
-   "observed": 0.0724
+   "observed": 0.0727
   },
   {
    "bin": "(0.1, 0.15]",
-   "n": 1273,
-   "predicted": 0.1264,
-   "observed": 0.1351
+   "n": 1292,
+   "predicted": 0.1265,
+   "observed": 0.1354
   },
   {
    "bin": "(0.15, 0.2]",
-   "n": 675,
-   "predicted": 0.1698,
+   "n": 685,
+   "predicted": 0.1697,
    "observed": 0.1956
   },
   {
    "bin": "(0.2, 0.3]",
-   "n": 540,
-   "predicted": 0.2347,
-   "observed": 0.2778
+   "n": 548,
+   "predicted": 0.2349,
+   "observed": 0.2792
   },
   {
    "bin": "(0.3, 0.5]",
@@ -211,16 +211,16 @@
   "S4": {
    "name": "Win bet on the model's top boat when it is not the market favourite",
    "frozen_at": "2026-11-20",
-   "period": "2026-11-20 .. 2026-11-29",
-   "races": 52,
-   "tickets": 52,
-   "hits": 17,
-   "invest": 5200,
-   "return": 5380,
-   "roi": 103.5,
+   "period": "2026-11-20 .. 2026-11-30",
+   "races": 54,
+   "tickets": 54,
+   "hits": 18,
+   "invest": 5400,
+   "return": 5750,
+   "roi": 106.5,
    "roi_ci95": [
-    55.2,
-    156.4
+    60.6,
+    160.2
    ],
    "past_evidence": {
     "selection_roi": 115.7,

@@ -1,15 +1,15 @@
-# Verification (2026-10-19 .. 2026-12-07)
+# Verification (2026-10-19 .. 2026-12-08)
 
-Generated: 2026-12-08T13:36:22+09:00
+Generated: 2026-12-09T10:27:41+09:00
 
 ## By stadium (candidates = last pre-deadline decision, 100 JPY per ticket)
 
 | Stadium | Predicted races | Candidate races | Tickets | Hits | Hit % | Invested | Returned | ROI % | Mean exp. return % | Log-loss (model / market) |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Tokuyama | 318 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2819 / 2.1707 (n=318) |
+| Tokuyama | 330 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.2816 / 2.1717 (n=330) |
 | Ashiya | 300 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3053 / 2.1711 (n=288) |
 | Omura | 393 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3175 / 2.2297 (n=393) |
-| Total | 1011 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3027 / 2.194 (n=999) |
+| Total | 1023 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3023 / 2.194 (n=1011) |
 
 ## Rule applied with closing odds (reference)
 
@@ -17,21 +17,21 @@ The decision rule applied after the fact with closing odds. Closing odds are not
 
 | Stadium | Races | Tickets | Hits | Hit % | ROI % | Mean exp. return % |
 |---|---|---|---|---|---|---|
-| Tokuyama | 217 | 368 | 20 | 9.2 | 85.2 | 173.4 |
+| Tokuyama | 225 | 381 | 21 | 9.3 | 88.8 | 173.6 |
 | Ashiya | 224 | 403 | 22 | 9.8 | 77.0 | 178.3 |
 | Omura | 291 | 483 | 30 | 10.3 | 104.0 | 179.8 |
-| Total | 732 | 1254 | 72 | 9.8 | 89.8 | 177.4 |
+| Total | 740 | 1267 | 73 | 9.9 | 90.8 | 177.5 |
 
 ## Probability calibration (all combinations)
 
 | Probability band | N | Mean predicted | Observed |
 |---|---|---|---|
-| (0.0, 0.02] | 9054 | 0.010 | 0.007 |
-| (0.02, 0.05] | 4931 | 0.034 | 0.027 |
-| (0.05, 0.1] | 3071 | 0.074 | 0.072 |
-| (0.1, 0.15] | 1582 | 0.126 | 0.139 |
-| (0.15, 0.2] | 848 | 0.170 | 0.189 |
-| (0.2, 0.3] | 648 | 0.234 | 0.273 |
+| (0.0, 0.02] | 9160 | 0.010 | 0.007 |
+| (0.02, 0.05] | 4991 | 0.034 | 0.027 |
+| (0.05, 0.1] | 3107 | 0.074 | 0.072 |
+| (0.1, 0.15] | 1599 | 0.127 | 0.140 |
+| (0.15, 0.2] | 860 | 0.170 | 0.187 |
+| (0.2, 0.3] | 657 | 0.234 | 0.273 |
 | (0.3, 0.5] | 85 | 0.334 | 0.388 |
 | (0.5, 1.0] | 1 | 0.636 | 0.000 |
 

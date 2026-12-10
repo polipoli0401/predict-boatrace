@@ -1,6 +1,6 @@
 # Verification (2026-10-19 .. 2026-12-08)
 
-Generated: 2026-12-09T10:27:41+09:00
+Generated: 2026-12-10T14:56:53+09:00
 
 ## By stadium (candidates = last pre-deadline decision, 100 JPY per ticket)
 

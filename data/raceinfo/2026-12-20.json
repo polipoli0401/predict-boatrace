@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "updated_at": "2026-12-20T00:51:06+09:00",
+ "updated_at": "2026-12-20T08:58:59+09:00",
  "races": {
   "21-01": {
    "stadium_id": "21",
@@ -16,8 +16,15 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
    "finished": false
   },
   "21-02": {

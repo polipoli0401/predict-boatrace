@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T04:16:30+09:00",
- "period": "2026-10-19 .. 2026-12-19",
+ "generated_at": "2026-12-21T04:33:39+09:00",
+ "period": "2026-10-19 .. 2026-12-20",
  "by_stadium": {
   "18": {
    "races": 402,
@@ -28,8 +28,8 @@
    ]
   },
   "21": {
-   "races": 383,
-   "model_log_loss": 2.318,
+   "races": 395,
+   "model_log_loss": 2.3168,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -53,8 +53,8 @@
    ]
   },
   "24": {
-   "races": 453,
-   "model_log_loss": 2.3407,
+   "races": 465,
+   "model_log_loss": 2.3508,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -78,8 +78,8 @@
    ]
   },
   "all": {
-   "races": 1238,
-   "model_log_loss": 2.322,
+   "races": 1262,
+   "model_log_loss": 2.3256,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -106,45 +106,45 @@
  "calibration": [
   {
    "bin": "(0.0, 0.02]",
-   "n": 11069,
-   "predicted": 0.0103,
-   "observed": 0.0072
+   "n": 11265,
+   "predicted": 0.0104,
+   "observed": 0.0073
   },
   {
    "bin": "(0.02, 0.05]",
-   "n": 6031,
+   "n": 6163,
    "predicted": 0.034,
-   "observed": 0.0285
+   "observed": 0.0287
   },
   {
    "bin": "(0.05, 0.1]",
-   "n": 3800,
-   "predicted": 0.0738,
+   "n": 3879,
+   "predicted": 0.0737,
    "observed": 0.0755
   },
   {
    "bin": "(0.1, 0.15]",
-   "n": 1926,
+   "n": 1960,
    "predicted": 0.1267,
-   "observed": 0.1324
+   "observed": 0.1316
   },
   {
    "bin": "(0.15, 0.2]",
-   "n": 1052,
+   "n": 1079,
    "predicted": 0.1694,
-   "observed": 0.1873
+   "observed": 0.1872
   },
   {
    "bin": "(0.2, 0.3]",
-   "n": 786,
-   "predicted": 0.2333,
-   "observed": 0.2659
+   "n": 797,
+   "predicted": 0.2332,
+   "observed": 0.266
   },
   {
    "bin": "(0.3, 0.5]",
-   "n": 95,
-   "predicted": 0.3353,
-   "observed": 0.4
+   "n": 96,
+   "predicted": 0.3351,
+   "observed": 0.3958
   },
   {
    "bin": "(0.5, 1.0]",

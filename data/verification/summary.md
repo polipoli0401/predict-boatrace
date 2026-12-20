@@ -1,15 +1,15 @@
-# Verification (2026-10-19 .. 2026-12-19)
+# Verification (2026-10-19 .. 2026-12-20)
 
-Generated: 2026-12-20T04:16:30+09:00
+Generated: 2026-12-21T04:33:39+09:00
 
 ## By stadium (candidates = last pre-deadline decision, 100 JPY per ticket)
 
 | Stadium | Predicted races | Candidate races | Tickets | Hits | Hit % | Invested | Returned | ROI % | Mean exp. return % | Log-loss (model / market) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Tokuyama | 402 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3049 / 2.1953 (n=402) |
-| Ashiya | 383 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3209 / 2.1863 (n=371) |
-| Omura | 453 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3407 / 2.249 (n=453) |
-| Total | 1238 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.323 / 2.2124 (n=1226) |
+| Ashiya | 395 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3209 / 2.1863 (n=371) |
+| Omura | 465 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.3407 / 2.249 (n=453) |
+| Total | 1262 | 0 | 0 | 0 | — | 0 | 0 | — | — | 2.323 / 2.2124 (n=1226) |
 
 ## Rule applied with closing odds (reference)
 
@@ -26,13 +26,13 @@ The decision rule applied after the fact with closing odds. Closing odds are not
 
 | Probability band | N | Mean predicted | Observed |
 |---|---|---|---|
-| (0.0, 0.02] | 11069 | 0.010 | 0.007 |
-| (0.02, 0.05] | 6031 | 0.034 | 0.029 |
-| (0.05, 0.1] | 3800 | 0.074 | 0.075 |
-| (0.1, 0.15] | 1926 | 0.127 | 0.132 |
-| (0.15, 0.2] | 1052 | 0.169 | 0.187 |
-| (0.2, 0.3] | 786 | 0.233 | 0.266 |
-| (0.3, 0.5] | 95 | 0.335 | 0.400 |
+| (0.0, 0.02] | 11265 | 0.010 | 0.007 |
+| (0.02, 0.05] | 6163 | 0.034 | 0.029 |
+| (0.05, 0.1] | 3879 | 0.074 | 0.075 |
+| (0.1, 0.15] | 1960 | 0.127 | 0.132 |
+| (0.15, 0.2] | 1079 | 0.169 | 0.187 |
+| (0.2, 0.3] | 797 | 0.233 | 0.266 |
+| (0.3, 0.5] | 96 | 0.335 | 0.396 |
 | (0.5, 1.0] | 1 | 0.636 | 0.000 |
 
 Lower log-loss is better. Market = closing odds inverted and normalised. Small samples fluctuate strongly; do not act on them.

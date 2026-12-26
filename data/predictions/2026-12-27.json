@@ -1,0 +1,4463 @@
+{
+ "date": "2026-12-27",
+ "races": {
+  "18-01": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 1,
+   "closed_at": "2026-12-27 08:35:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 3576,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 3814,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4382,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5022,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4784,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3878,
+     "racer_class": 3
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.51036,
+     "p_top3": 0.92714
+    },
+    {
+     "boat": 2,
+     "p_win": 0.13256,
+     "p_top3": 0.44698
+    },
+    {
+     "boat": 3,
+     "p_win": 0.1299,
+     "p_top3": 0.51617
+    },
+    {
+     "boat": 4,
+     "p_win": 0.11891,
+     "p_top3": 0.4325
+    },
+    {
+     "boat": 5,
+     "p_win": 0.08753,
+     "p_top3": 0.37662
+    },
+    {
+     "boat": 6,
+     "p_win": 0.02075,
+     "p_top3": 0.18991
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.14918,
+     "raw_probability": 0.18402
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.14513,
+     "raw_probability": 0.16551
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.14305,
+     "raw_probability": 0.16147
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.11055,
+     "raw_probability": 0.11627
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.11055,
+     "raw_probability": 0.11341
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.09734,
+     "raw_probability": 0.10191
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.03062,
+     "raw_probability": 0.02533
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.03062,
+     "raw_probability": 0.0247
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.03062,
+     "raw_probability": 0.02217
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.02676,
+     "raw_probability": 0.01887
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.02472,
+     "raw_probability": 0.01549
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01824,
+     "raw_probability": 0.01337
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01824,
+     "raw_probability": 0.01207
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01824,
+     "raw_probability": 0.01179
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.0093,
+     "raw_probability": 0.00295
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00826,
+     "raw_probability": 0.00266
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00826,
+     "raw_probability": 0.0026
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00677,
+     "raw_probability": 0.00188
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00677,
+     "raw_probability": 0.00184
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00677,
+     "raw_probability": 0.00166
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-02": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 2,
+   "closed_at": "2026-12-27 09:01:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4593,
+     "racer_class": 2
+    },
+    {
+     "boat": 2,
+     "racer_number": 4693,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 5351,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5438,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 4395,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3965,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.43027,
+     "p_top3": 0.90851
+    },
+    {
+     "boat": 2,
+     "p_win": 0.11231,
+     "p_top3": 0.44452
+    },
+    {
+     "boat": 3,
+     "p_win": 0.18979,
+     "p_top3": 0.56589
+    },
+    {
+     "boat": 4,
+     "p_win": 0.0141,
+     "p_top3": 0.09759
+    },
+    {
+     "boat": 5,
+     "p_win": 0.11198,
+     "p_top3": 0.35564
+    },
+    {
+     "boat": 6,
+     "p_win": 0.14154,
+     "p_top3": 0.5616
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-3-6",
+     "probability": 0.17397,
+     "raw_probability": 0.21124
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.1431,
+     "raw_probability": 0.16098
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.1431,
+     "raw_probability": 0.16043
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.09914,
+     "raw_probability": 0.11074
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.09914,
+     "raw_probability": 0.11036
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.08458,
+     "raw_probability": 0.08387
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.03986,
+     "raw_probability": 0.0303
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.03986,
+     "raw_probability": 0.03019
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.03064,
+     "raw_probability": 0.02308
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.02677,
+     "raw_probability": 0.01806
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.02472,
+     "raw_probability": 0.0161
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01824,
+     "raw_probability": 0.01235
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.01595,
+     "raw_probability": 0.00936
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.01595,
+     "raw_probability": 0.00933
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00936,
+     "raw_probability": 0.00341
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.00826,
+     "raw_probability": 0.0026
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.00826,
+     "raw_probability": 0.00259
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00677,
+     "raw_probability": 0.00182
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00677,
+     "raw_probability": 0.00181
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.00555,
+     "raw_probability": 0.00138
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-03": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 3,
+   "closed_at": "2026-12-27 09:27:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4679,
+     "racer_class": 2
+    },
+    {
+     "boat": 2,
+     "racer_number": 4664,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4729,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5311,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4098,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 4409,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.40412,
+     "p_top3": 0.88758
+    },
+    {
+     "boat": 2,
+     "p_win": 0.10954,
+     "p_top3": 0.37738
+    },
+    {
+     "boat": 3,
+     "p_win": 0.16007,
+     "p_top3": 0.47868
+    },
+    {
+     "boat": 4,
+     "p_win": 0.22809,
+     "p_top3": 0.6201
+    },
+    {
+     "boat": 5,
+     "p_win": 0.0232,
+     "p_top3": 0.18672
+    },
+    {
+     "boat": 6,
+     "p_win": 0.07498,
+     "p_top3": 0.49307
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-3-4",
+     "probability": 0.20584,
+     "raw_probability": 0.27637
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.15221,
+     "raw_probability": 0.17666
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.11279,
+     "raw_probability": 0.11606
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.09931,
+     "raw_probability": 0.1099
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.07679,
+     "raw_probability": 0.07202
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.0507,
+     "raw_probability": 0.04567
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.04924,
+     "raw_probability": 0.04352
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.04174,
+     "raw_probability": 0.034
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.04066,
+     "raw_probability": 0.02859
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.03069,
+     "raw_probability": 0.02103
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.02731,
+     "raw_probability": 0.01829
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01861,
+     "raw_probability": 0.01162
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.01861,
+     "raw_probability": 0.0133
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.01626,
+     "raw_probability": 0.00868
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01529,
+     "raw_probability": 0.00836
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01197,
+     "raw_probability": 0.00535
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00955,
+     "raw_probability": 0.00351
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.00955,
+     "raw_probability": 0.0034
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00722,
+     "raw_probability": 0.00223
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00566,
+     "raw_probability": 0.00143
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-04": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 4,
+   "closed_at": "2026-12-27 09:53:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4467,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 4822,
+     "racer_class": 2
+    },
+    {
+     "boat": 3,
+     "racer_number": 4632,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 4650,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 5114,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 4226,
+     "racer_class": 3
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.39906,
+     "p_top3": 0.91041
+    },
+    {
+     "boat": 2,
+     "p_win": 0.26099,
+     "p_top3": 0.78186
+    },
+    {
+     "boat": 3,
+     "p_win": 0.11055,
+     "p_top3": 0.50819
+    },
+    {
+     "boat": 4,
+     "p_win": 0.10983,
+     "p_top3": 0.46493
+    },
+    {
+     "boat": 5,
+     "p_win": 0.10297,
+     "p_top3": 0.41242
+    },
+    {
+     "boat": 6,
+     "p_win": 0.01661,
+     "p_top3": 0.14378
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.17864,
+     "raw_probability": 0.21303
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.17864,
+     "raw_probability": 0.21148
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.15324,
+     "raw_probability": 0.19664
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.07188,
+     "raw_probability": 0.06902
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.06709,
+     "raw_probability": 0.06411
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.06709,
+     "raw_probability": 0.06363
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.04203,
+     "raw_probability": 0.0341
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.04093,
+     "raw_probability": 0.02896
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.04093,
+     "raw_probability": 0.0317
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.04093,
+     "raw_probability": 0.03146
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01789,
+     "raw_probability": 0.01072
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.01637,
+     "raw_probability": 0.00932
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01637,
+     "raw_probability": 0.00925
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.01637,
+     "raw_probability": 0.00859
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01137,
+     "raw_probability": 0.00464
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01137,
+     "raw_probability": 0.0046
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.01049,
+     "raw_probability": 0.00428
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00696,
+     "raw_probability": 0.00157
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.0057,
+     "raw_probability": 0.00146
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.0057,
+     "raw_probability": 0.00145
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-05": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 5,
+   "closed_at": "2026-12-27 10:21:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4748,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 4382,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 5386,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 4555,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4866,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3654,
+     "racer_class": 2
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.4325,
+     "p_top3": 0.92782
+    },
+    {
+     "boat": 2,
+     "p_win": 0.11283,
+     "p_top3": 0.45447
+    },
+    {
+     "boat": 3,
+     "p_win": 0.10583,
+     "p_top3": 0.2944
+    },
+    {
+     "boat": 4,
+     "p_win": 0.1431,
+     "p_top3": 0.49717
+    },
+    {
+     "boat": 5,
+     "p_win": 0.06575,
+     "p_top3": 0.33251
+    },
+    {
+     "boat": 6,
+     "p_win": 0.14,
+     "p_top3": 0.58974
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-4-6",
+     "probability": 0.13109,
+     "raw_probability": 0.14723
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.10441,
+     "raw_probability": 0.1141
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.0936,
+     "raw_probability": 0.11109
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.09193,
+     "raw_probability": 0.106
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.09193,
+     "raw_probability": 0.1032
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.07803,
+     "raw_probability": 0.07988
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.06168,
+     "raw_probability": 0.06257
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.06168,
+     "raw_probability": 0.06091
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.04937,
+     "raw_probability": 0.04708
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.04558,
+     "raw_probability": 0.04372
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.0284,
+     "raw_probability": 0.02124
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.02587,
+     "raw_probability": 0.01975
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.02334,
+     "raw_probability": 0.01538
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.02334,
+     "raw_probability": 0.01498
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.01722,
+     "raw_probability": 0.01171
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01505,
+     "raw_probability": 0.00912
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.01505,
+     "raw_probability": 0.00888
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01415,
+     "raw_probability": 0.00848
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.01415,
+     "raw_probability": 0.00826
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01411,
+     "raw_probability": 0.00643
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-06": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 6,
+   "closed_at": "2026-12-27 10:50:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 5284,
+     "racer_class": 4
+    },
+    {
+     "boat": 2,
+     "racer_number": 4835,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 3814,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 4057,
+     "racer_class": 2
+    },
+    {
+     "boat": 5,
+     "racer_number": 5022,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3908,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.36744,
+     "p_top3": 0.73803
+    },
+    {
+     "boat": 2,
+     "p_win": 0.20082,
+     "p_top3": 0.60352
+    },
+    {
+     "boat": 3,
+     "p_win": 0.09403,
+     "p_top3": 0.38371
+    },
+    {
+     "boat": 4,
+     "p_win": 0.16397,
+     "p_top3": 0.56498
+    },
+    {
+     "boat": 5,
+     "p_win": 0.07502,
+     "p_top3": 0.2944
+    },
+    {
+     "boat": 6,
+     "p_win": 0.09871,
+     "p_top3": 0.47279
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-4",
+     "probability": 0.14495,
+     "raw_probability": 0.1977
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.09373,
+     "raw_probability": 0.10327
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.09373,
+     "raw_probability": 0.10904
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.08142,
+     "raw_probability": 0.08382
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.07956,
+     "raw_probability": 0.08058
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.07956,
+     "raw_probability": 0.07938
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.06289,
+     "raw_probability": 0.0619
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.04647,
+     "raw_probability": 0.04354
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.0394,
+     "raw_probability": 0.03392
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.0394,
+     "raw_probability": 0.03364
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.03837,
+     "raw_probability": 0.03211
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.03837,
+     "raw_probability": 0.03187
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.02949,
+     "raw_probability": 0.02487
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.02577,
+     "raw_probability": 0.01762
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.02223,
+     "raw_probability": 0.01375
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.02223,
+     "raw_probability": 0.01365
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01756,
+     "raw_probability": 0.01302
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01677,
+     "raw_probability": 0.01009
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.01677,
+     "raw_probability": 0.01065
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.0113,
+     "raw_probability": 0.00559
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-07": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 7,
+   "closed_at": "2026-12-27 11:22:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 3994,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 4784,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4098,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 4990,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 3357,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 5438,
+     "racer_class": 4
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.41684,
+     "p_top3": 0.86138
+    },
+    {
+     "boat": 2,
+     "p_win": 0.29365,
+     "p_top3": 0.73552
+    },
+    {
+     "boat": 3,
+     "p_win": 0.11572,
+     "p_top3": 0.46616
+    },
+    {
+     "boat": 4,
+     "p_win": 0.12561,
+     "p_top3": 0.44349
+    },
+    {
+     "boat": 5,
+     "p_win": 0.04351,
+     "p_top3": 0.30491
+    },
+    {
+     "boat": 6,
+     "p_win": 0.00466,
+     "p_top3": 0.1269
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-4",
+     "probability": 0.27492,
+     "raw_probability": 0.33008
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.23174,
+     "raw_probability": 0.30048
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.10748,
+     "raw_probability": 0.10462
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.09336,
+     "raw_probability": 0.09291
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.05938,
+     "raw_probability": 0.05001
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.044,
+     "raw_probability": 0.02895
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.044,
+     "raw_probability": 0.03189
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.02955,
+     "raw_probability": 0.01726
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.02729,
+     "raw_probability": 0.01569
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.01923,
+     "raw_probability": 0.01082
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01296,
+     "raw_probability": 0.0052
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01034,
+     "raw_probability": 0.00327
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.01027,
+     "raw_probability": 0.00297
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.00748,
+     "raw_probability": 0.00161
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00748,
+     "raw_probability": 0.00177
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.00612,
+     "raw_probability": 0.00101
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00382,
+     "raw_probability": 0.00055
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00382,
+     "raw_probability": 0.00053
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00338,
+     "raw_probability": 0.00017
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00338,
+     "raw_probability": 0.00018
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-08": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 8,
+   "closed_at": "2026-12-27 11:54:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4644,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 4395,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 3878,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5038,
+     "racer_class": 2
+    },
+    {
+     "boat": 5,
+     "racer_number": 4694,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 4215,
+     "racer_class": 2
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.49882,
+     "p_top3": 0.92903
+    },
+    {
+     "boat": 2,
+     "p_win": 0.17479,
+     "p_top3": 0.56617
+    },
+    {
+     "boat": 3,
+     "p_win": 0.09808,
+     "p_top3": 0.38915
+    },
+    {
+     "boat": 4,
+     "p_win": 0.13325,
+     "p_top3": 0.50052
+    },
+    {
+     "boat": 5,
+     "p_win": 0.06384,
+     "p_top3": 0.23748
+    },
+    {
+     "boat": 6,
+     "p_win": 0.03121,
+     "p_top3": 0.25754
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-4",
+     "probability": 0.20105,
+     "raw_probability": 0.2533
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.14866,
+     "raw_probability": 0.17718
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.11415,
+     "raw_probability": 0.12519
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.09876,
+     "raw_probability": 0.11036
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.08233,
+     "raw_probability": 0.07779
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.05824,
+     "raw_probability": 0.05197
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.05824,
+     "raw_probability": 0.05405
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.04077,
+     "raw_probability": 0.03655
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.03052,
+     "raw_probability": 0.02535
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.03052,
+     "raw_probability": 0.02182
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.02463,
+     "raw_probability": 0.01567
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.02301,
+     "raw_probability": 0.01365
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01714,
+     "raw_probability": 0.00961
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01489,
+     "raw_probability": 0.00644
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01489,
+     "raw_probability": 0.00693
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01103,
+     "raw_probability": 0.00454
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00933,
+     "raw_probability": 0.00327
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00927,
+     "raw_probability": 0.00284
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00705,
+     "raw_probability": 0.00205
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00553,
+     "raw_probability": 0.00144
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-09": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 9,
+   "closed_at": "2026-12-27 12:26:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 5311,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 4724,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4389,
+     "racer_class": 2
+    },
+    {
+     "boat": 4,
+     "racer_number": 3202,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4693,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3747,
+     "racer_class": 2
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.49442,
+     "p_top3": 0.88714
+    },
+    {
+     "boat": 2,
+     "p_win": 0.09203,
+     "p_top3": 0.36856
+    },
+    {
+     "boat": 3,
+     "p_win": 0.1831,
+     "p_top3": 0.59636
+    },
+    {
+     "boat": 4,
+     "p_win": 0.11143,
+     "p_top3": 0.35118
+    },
+    {
+     "boat": 5,
+     "p_win": 0.06112,
+     "p_top3": 0.26641
+    },
+    {
+     "boat": 6,
+     "p_win": 0.0579,
+     "p_top3": 0.30276
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-3-4",
+     "probability": 0.17235,
+     "raw_probability": 0.21319
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.14383,
+     "raw_probability": 0.17148
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.09646,
+     "raw_probability": 0.10341
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.09646,
+     "raw_probability": 0.10958
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.08379,
+     "raw_probability": 0.09185
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.06472,
+     "raw_probability": 0.05848
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.06367,
+     "raw_probability": 0.05517
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.05181,
+     "raw_probability": 0.04686
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.04783,
+     "raw_probability": 0.0442
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.03421,
+     "raw_probability": 0.02808
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.02652,
+     "raw_probability": 0.01753
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01807,
+     "raw_probability": 0.01123
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.01726,
+     "raw_probability": 0.0106
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.0158,
+     "raw_probability": 0.00855
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.0158,
+     "raw_probability": 0.00906
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.01163,
+     "raw_probability": 0.00548
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01163,
+     "raw_probability": 0.00502
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01096,
+     "raw_probability": 0.00473
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00922,
+     "raw_probability": 0.00303
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00796,
+     "raw_probability": 0.00245
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-10": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 10,
+   "closed_at": "2026-12-27 12:58:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 3965,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 3908,
+     "racer_class": 1
+    },
+    {
+     "boat": 3,
+     "racer_number": 4555,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5351,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4822,
+     "racer_class": 2
+    },
+    {
+     "boat": 6,
+     "racer_number": 4679,
+     "racer_class": 2
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.58242,
+     "p_top3": 0.89924
+    },
+    {
+     "boat": 2,
+     "p_win": 0.15697,
+     "p_top3": 0.6043
+    },
+    {
+     "boat": 3,
+     "p_win": 0.08606,
+     "p_top3": 0.39471
+    },
+    {
+     "boat": 4,
+     "p_win": 0.08788,
+     "p_top3": 0.34877
+    },
+    {
+     "boat": 5,
+     "p_win": 0.07152,
+     "p_top3": 0.39325
+    },
+    {
+     "boat": 6,
+     "p_win": 0.01514,
+     "p_top3": 0.19403
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.18093,
+     "raw_probability": 0.21462
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.18093,
+     "raw_probability": 0.21977
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.15294,
+     "raw_probability": 0.17463
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.10127,
+     "raw_probability": 0.10468
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.08797,
+     "raw_probability": 0.08293
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.08797,
+     "raw_probability": 0.08496
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.04256,
+     "raw_probability": 0.03443
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.02571,
+     "raw_probability": 0.0162
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.02571,
+     "raw_probability": 0.0166
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.01897,
+     "raw_probability": 0.01312
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.01812,
+     "raw_probability": 0.01031
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01559,
+     "raw_probability": 0.00823
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01559,
+     "raw_probability": 0.00843
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01062,
+     "raw_probability": 0.00423
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.00704,
+     "raw_probability": 0.00164
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00704,
+     "raw_probability": 0.00168
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00577,
+     "raw_probability": 0.00134
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00547,
+     "raw_probability": 0.00084
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00489,
+     "raw_probability": 0.00067
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00489,
+     "raw_probability": 0.00069
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-11": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 11,
+   "closed_at": "2026-12-27 13:33:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 3654,
+     "racer_class": 2
+    },
+    {
+     "boat": 2,
+     "racer_number": 5114,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4467,
+     "racer_class": 1
+    },
+    {
+     "boat": 4,
+     "racer_number": 4835,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4593,
+     "racer_class": 2
+    },
+    {
+     "boat": 6,
+     "racer_number": 3576,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.52776,
+     "p_top3": 0.93529
+    },
+    {
+     "boat": 2,
+     "p_win": 0.16422,
+     "p_top3": 0.53129
+    },
+    {
+     "boat": 3,
+     "p_win": 0.11248,
+     "p_top3": 0.53063
+    },
+    {
+     "boat": 4,
+     "p_win": 0.08467,
+     "p_top3": 0.37094
+    },
+    {
+     "boat": 5,
+     "p_win": 0.06053,
+     "p_top3": 0.3372
+    },
+    {
+     "boat": 6,
+     "p_win": 0.05034,
+     "p_top3": 0.23678
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.17173,
+     "raw_probability": 0.22411
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.14125,
+     "raw_probability": 0.16209
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.10916,
+     "raw_probability": 0.11228
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.09234,
+     "raw_probability": 0.10085
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.08349,
+     "raw_probability": 0.09223
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.07432,
+     "raw_probability": 0.0697
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.06345,
+     "raw_probability": 0.05719
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.0531,
+     "raw_probability": 0.05013
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.04497,
+     "raw_probability": 0.04112
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.03935,
+     "raw_probability": 0.02835
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.0228,
+     "raw_probability": 0.01411
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01698,
+     "raw_probability": 0.00981
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01479,
+     "raw_probability": 0.00807
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01475,
+     "raw_probability": 0.00714
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01159,
+     "raw_probability": 0.00587
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01093,
+     "raw_probability": 0.00458
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.01008,
+     "raw_probability": 0.00408
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.01008,
+     "raw_probability": 0.00376
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00815,
+     "raw_probability": 0.00262
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00669,
+     "raw_probability": 0.00191
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "18-12": {
+   "date": "2026-12-27",
+   "stadium_id": "18",
+   "race_number": 12,
+   "closed_at": "2026-12-27 14:13:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4409,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 4215,
+     "racer_class": 2
+    },
+    {
+     "boat": 3,
+     "racer_number": 4644,
+     "racer_class": 1
+    },
+    {
+     "boat": 4,
+     "racer_number": 4729,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 5284,
+     "racer_class": 4
+    },
+    {
+     "boat": 6,
+     "racer_number": 4748,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.50044,
+     "p_top3": 0.90338
+    },
+    {
+     "boat": 2,
+     "p_win": 0.1642,
+     "p_top3": 0.61077
+    },
+    {
+     "boat": 3,
+     "p_win": 0.16338,
+     "p_top3": 0.65539
+    },
+    {
+     "boat": 4,
+     "p_win": 0.08302,
+     "p_top3": 0.35536
+    },
+    {
+     "boat": 5,
+     "p_win": 0.03462,
+     "p_top3": 0.22159
+    },
+    {
+     "boat": 6,
+     "p_win": 0.05434,
+     "p_top3": 0.36828
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.21156,
+     "raw_probability": 0.30345
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.13067,
+     "raw_probability": 0.13643
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.13067,
+     "raw_probability": 0.13553
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.08524,
+     "raw_probability": 0.08614
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.08524,
+     "raw_probability": 0.08557
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.05892,
+     "raw_probability": 0.05365
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.05892,
+     "raw_probability": 0.05329
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.04124,
+     "raw_probability": 0.03789
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.03087,
+     "raw_probability": 0.02355
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.03087,
+     "raw_probability": 0.02144
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.02492,
+     "raw_probability": 0.01478
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.02328,
+     "raw_probability": 0.01359
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.0151,
+     "raw_probability": 0.00848
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01506,
+     "raw_probability": 0.00623
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.01506,
+     "raw_probability": 0.00619
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.0103,
+     "raw_probability": 0.00389
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.0103,
+     "raw_probability": 0.00386
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.0081,
+     "raw_probability": 0.00246
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.0081,
+     "raw_probability": 0.00245
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00559,
+     "raw_probability": 0.00112
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-01": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 1,
+   "closed_at": "2026-12-27 15:17:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 5207,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 4258,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 3161,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5384,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 5413,
+     "racer_class": 4
+    },
+    {
+     "boat": 6,
+     "racer_number": 4303,
+     "racer_class": 3
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.4486,
+     "p_top3": 0.9102
+    },
+    {
+     "boat": 2,
+     "p_win": 0.2685,
+     "p_top3": 0.70447
+    },
+    {
+     "boat": 3,
+     "p_win": 0.1397,
+     "p_top3": 0.61148
+    },
+    {
+     "boat": 4,
+     "p_win": 0.02747,
+     "p_top3": 0.12546
+    },
+    {
+     "boat": 5,
+     "p_win": 0.03274,
+     "p_top3": 0.20927
+    },
+    {
+     "boat": 6,
+     "p_win": 0.08299,
+     "p_top3": 0.48631
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.28054,
+     "raw_probability": 0.38272
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.18258,
+     "raw_probability": 0.21225
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.08877,
+     "raw_probability": 0.08491
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.08674,
+     "raw_probability": 0.07954
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.07346,
+     "raw_probability": 0.06641
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.04295,
+     "raw_probability": 0.03412
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.04183,
+     "raw_probability": 0.03154
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.03625,
+     "raw_probability": 0.02631
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.0281,
+     "raw_probability": 0.01718
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.02595,
+     "raw_probability": 0.01432
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.01915,
+     "raw_probability": 0.01273
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.01829,
+     "raw_probability": 0.01062
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.01569,
+     "raw_probability": 0.00702
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01232,
+     "raw_probability": 0.00586
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.01232,
+     "raw_probability": 0.00529
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00976,
+     "raw_probability": 0.00302
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00843,
+     "raw_probability": 0.00252
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.00743,
+     "raw_probability": 0.00218
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.00582,
+     "raw_probability": 0.00094
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00363,
+     "raw_probability": 0.00052
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-02": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 2,
+   "closed_at": "2026-12-27 15:40:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4301,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 3978,
+     "racer_class": 2
+    },
+    {
+     "boat": 3,
+     "racer_number": 4393,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 4424,
+     "racer_class": 2
+    },
+    {
+     "boat": 5,
+     "racer_number": 5495,
+     "racer_class": 4
+    },
+    {
+     "boat": 6,
+     "racer_number": 4174,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.34293,
+     "p_top3": 0.77387
+    },
+    {
+     "boat": 2,
+     "p_win": 0.27924,
+     "p_top3": 0.81558
+    },
+    {
+     "boat": 3,
+     "p_win": 0.05717,
+     "p_top3": 0.38126
+    },
+    {
+     "boat": 4,
+     "p_win": 0.2055,
+     "p_top3": 0.63344
+    },
+    {
+     "boat": 5,
+     "p_win": 0.0023,
+     "p_top3": 0.03346
+    },
+    {
+     "boat": 6,
+     "p_win": 0.11286,
+     "p_top3": 0.68264
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-4",
+     "probability": 0.28405,
+     "raw_probability": 0.37376
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.16028,
+     "raw_probability": 0.18054
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.11878,
+     "raw_probability": 0.11553
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.09084,
+     "raw_probability": 0.08592
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.09084,
+     "raw_probability": 0.08271
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.06847,
+     "raw_probability": 0.05482
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.04893,
+     "raw_probability": 0.03927
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.03709,
+     "raw_probability": 0.02613
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.02875,
+     "raw_probability": 0.01885
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.0196,
+     "raw_probability": 0.01231
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.01006,
+     "raw_probability": 0.00328
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.0076,
+     "raw_probability": 0.00209
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.00596,
+     "raw_probability": 0.00099
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.00596,
+     "raw_probability": 0.0015
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00505,
+     "raw_probability": 0.00072
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.00372,
+     "raw_probability": 0.00047
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.00372,
+     "raw_probability": 0.00034
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00372,
+     "raw_probability": 0.00047
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.00329,
+     "raw_probability": 0.00022
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00329,
+     "raw_probability": 0.00011
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-03": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 3,
+   "closed_at": "2026-12-27 16:24:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4889,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 5055,
+     "racer_class": 2
+    },
+    {
+     "boat": 3,
+     "racer_number": 4296,
+     "racer_class": 2
+    },
+    {
+     "boat": 4,
+     "racer_number": 4803,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4906,
+     "racer_class": 2
+    },
+    {
+     "boat": 6,
+     "racer_number": 4190,
+     "racer_class": 4
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.38811,
+     "p_top3": 0.79387
+    },
+    {
+     "boat": 2,
+     "p_win": 0.19521,
+     "p_top3": 0.60824
+    },
+    {
+     "boat": 3,
+     "p_win": 0.25662,
+     "p_top3": 0.75155
+    },
+    {
+     "boat": 4,
+     "p_win": 0.03768,
+     "p_top3": 0.19178
+    },
+    {
+     "boat": 5,
+     "p_win": 0.09414,
+     "p_top3": 0.40244
+    },
+    {
+     "boat": 6,
+     "p_win": 0.02824,
+     "p_top3": 0.29325
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.27722,
+     "raw_probability": 0.38905
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.1484,
+     "raw_probability": 0.16359
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.10282,
+     "raw_probability": 0.11051
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.06776,
+     "raw_probability": 0.06163
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.06666,
+     "raw_probability": 0.05563
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.05423,
+     "raw_probability": 0.04576
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.04731,
+     "raw_probability": 0.04149
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.04134,
+     "raw_probability": 0.03079
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.0312,
+     "raw_probability": 0.0209
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.02776,
+     "raw_probability": 0.01709
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.02564,
+     "raw_probability": 0.01551
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.01892,
+     "raw_probability": 0.01267
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01654,
+     "raw_probability": 0.00876
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.0155,
+     "raw_probability": 0.00606
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.0155,
+     "raw_probability": 0.0065
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.01148,
+     "raw_probability": 0.00449
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01148,
+     "raw_probability": 0.00472
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00833,
+     "raw_probability": 0.00243
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00702,
+     "raw_probability": 0.00169
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00488,
+     "raw_probability": 0.00071
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:01+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-04": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 4,
+   "closed_at": "2026-12-27 16:50:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4714,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 4727,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4363,
+     "racer_class": 2
+    },
+    {
+     "boat": 4,
+     "racer_number": 4684,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4095,
+     "racer_class": 1
+    },
+    {
+     "boat": 6,
+     "racer_number": 5288,
+     "racer_class": 3
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.3232,
+     "p_top3": 0.71146
+    },
+    {
+     "boat": 2,
+     "p_win": 0.11461,
+     "p_top3": 0.45887
+    },
+    {
+     "boat": 3,
+     "p_win": 0.17838,
+     "p_top3": 0.64203
+    },
+    {
+     "boat": 4,
+     "p_win": 0.14432,
+     "p_top3": 0.44937
+    },
+    {
+     "boat": 5,
+     "p_win": 0.22408,
+     "p_top3": 0.72669
+    },
+    {
+     "boat": 6,
+     "p_win": 0.01541,
+     "p_top3": 0.16098
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-3-5",
+     "probability": 0.14925,
+     "raw_probability": 0.20296
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.13987,
+     "raw_probability": 0.15648
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.11168,
+     "raw_probability": 0.11956
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.10867,
+     "raw_probability": 0.11564
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.08311,
+     "raw_probability": 0.08829
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.06878,
+     "raw_probability": 0.06696
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.06878,
+     "raw_probability": 0.06793
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.05523,
+     "raw_probability": 0.05117
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.04476,
+     "raw_probability": 0.03947
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.03917,
+     "raw_probability": 0.02933
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.02429,
+     "raw_probability": 0.01441
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.01712,
+     "raw_probability": 0.01061
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01473,
+     "raw_probability": 0.00815
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.01469,
+     "raw_probability": 0.00615
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.01469,
+     "raw_probability": 0.00621
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.01088,
+     "raw_probability": 0.00474
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.01004,
+     "raw_probability": 0.00362
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.0092,
+     "raw_probability": 0.00353
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.00811,
+     "raw_probability": 0.00269
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00696,
+     "raw_probability": 0.00208
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-05": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 5,
+   "closed_at": "2026-12-27 17:16:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4120,
+     "racer_class": 2
+    },
+    {
+     "boat": 2,
+     "racer_number": 4898,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 5380,
+     "racer_class": 4
+    },
+    {
+     "boat": 4,
+     "racer_number": 5496,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 4023,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3557,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.4885,
+     "p_top3": 0.91305
+    },
+    {
+     "boat": 2,
+     "p_win": 0.27566,
+     "p_top3": 0.69604
+    },
+    {
+     "boat": 3,
+     "p_win": 0.00819,
+     "p_top3": 0.10263
+    },
+    {
+     "boat": 4,
+     "p_win": 0.01784,
+     "p_top3": 0.0993
+    },
+    {
+     "boat": 5,
+     "p_win": 0.05855,
+     "p_top3": 0.33804
+    },
+    {
+     "boat": 6,
+     "p_win": 0.15126,
+     "p_top3": 0.6275
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-6",
+     "probability": 0.39712,
+     "raw_probability": 0.55617
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.18005,
+     "raw_probability": 0.19296
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.09972,
+     "raw_probability": 0.07871
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.07755,
+     "raw_probability": 0.05662
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.04167,
+     "raw_probability": 0.02577
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.04167,
+     "raw_probability": 0.02678
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.03696,
+     "raw_probability": 0.02289
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.02102,
+     "raw_probability": 0.0104
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.01808,
+     "raw_probability": 0.00762
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01808,
+     "raw_probability": 0.00781
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.0113,
+     "raw_probability": 0.00346
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.0113,
+     "raw_probability": 0.00355
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.00996,
+     "raw_probability": 0.00268
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.00669,
+     "raw_probability": 0.001
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.00669,
+     "raw_probability": 0.00122
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00669,
+     "raw_probability": 0.00122
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.00417,
+     "raw_probability": 0.00035
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00417,
+     "raw_probability": 0.00056
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00369,
+     "raw_probability": 0.00016
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.0034,
+     "raw_probability": 6e-05
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-06": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 6,
+   "closed_at": "2026-12-27 17:42:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4744,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 3621,
+     "racer_class": 2
+    },
+    {
+     "boat": 3,
+     "racer_number": 4299,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5413,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 4317,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 4532,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.34996,
+     "p_top3": 0.56365
+    },
+    {
+     "boat": 2,
+     "p_win": 0.31875,
+     "p_top3": 0.7987
+    },
+    {
+     "boat": 3,
+     "p_win": 0.13947,
+     "p_top3": 0.44485
+    },
+    {
+     "boat": 4,
+     "p_win": 0.02067,
+     "p_top3": 0.10742
+    },
+    {
+     "boat": 5,
+     "p_win": 0.07411,
+     "p_top3": 0.28244
+    },
+    {
+     "boat": 6,
+     "p_win": 0.09703,
+     "p_top3": 0.47462
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.21768,
+     "raw_probability": 0.299
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.15613,
+     "raw_probability": 0.19772
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.14398,
+     "raw_probability": 0.1473
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.06774,
+     "raw_probability": 0.06179
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.06062,
+     "raw_probability": 0.05278
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.05422,
+     "raw_probability": 0.04589
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.04723,
+     "raw_probability": 0.03899
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.04723,
+     "raw_probability": 0.03921
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.04133,
+     "raw_probability": 0.03012
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.03581,
+     "raw_probability": 0.02577
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.01892,
+     "raw_probability": 0.01206
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.01807,
+     "raw_probability": 0.01031
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01554,
+     "raw_probability": 0.00791
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.01554,
+     "raw_probability": 0.00849
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.0155,
+     "raw_probability": 0.00677
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.01217,
+     "raw_probability": 0.00586
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01217,
+     "raw_probability": 0.00502
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00734,
+     "raw_probability": 0.00223
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.00702,
+     "raw_probability": 0.00166
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00575,
+     "raw_probability": 0.0011
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-07": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 7,
+   "closed_at": "2026-12-27 18:10:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4424,
+     "racer_class": 2
+    },
+    {
+     "boat": 2,
+     "racer_number": 3161,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4305,
+     "racer_class": 1
+    },
+    {
+     "boat": 4,
+     "racer_number": 5334,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 5309,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 5369,
+     "racer_class": 3
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.39181,
+     "p_top3": 0.92188
+    },
+    {
+     "boat": 2,
+     "p_win": 0.13122,
+     "p_top3": 0.53631
+    },
+    {
+     "boat": 3,
+     "p_win": 0.31872,
+     "p_top3": 0.86743
+    },
+    {
+     "boat": 4,
+     "p_win": 0.06974,
+     "p_top3": 0.25829
+    },
+    {
+     "boat": 5,
+     "p_win": 0.07784,
+     "p_top3": 0.29404
+    },
+    {
+     "boat": 6,
+     "p_win": 0.01067,
+     "p_top3": 0.1505
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.26812,
+     "raw_probability": 0.35022
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.16066,
+     "raw_probability": 0.19563
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.15831,
+     "raw_probability": 0.17382
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.06919,
+     "raw_probability": 0.05535
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.05791,
+     "raw_probability": 0.04911
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.04904,
+     "raw_probability": 0.03847
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.04406,
+     "raw_probability": 0.03414
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.03718,
+     "raw_probability": 0.02707
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.03298,
+     "raw_probability": 0.02517
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.02882,
+     "raw_probability": 0.01889
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.01609,
+     "raw_probability": 0.00704
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01264,
+     "raw_probability": 0.0058
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01192,
+     "raw_probability": 0.0049
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.011,
+     "raw_probability": 0.00387
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01008,
+     "raw_probability": 0.00343
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00889,
+     "raw_probability": 0.00271
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00865,
+     "raw_probability": 0.0024
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00567,
+     "raw_probability": 0.00083
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00506,
+     "raw_probability": 0.00074
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00372,
+     "raw_probability": 0.00041
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-08": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 8,
+   "closed_at": "2026-12-27 18:40:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4803,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 4119,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 3257,
+     "racer_class": 1
+    },
+    {
+     "boat": 4,
+     "racer_number": 4258,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 4301,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 5493,
+     "racer_class": 4
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.30513,
+     "p_top3": 0.64247
+    },
+    {
+     "boat": 2,
+     "p_win": 0.23818,
+     "p_top3": 0.72298
+    },
+    {
+     "boat": 3,
+     "p_win": 0.27379,
+     "p_top3": 0.63123
+    },
+    {
+     "boat": 4,
+     "p_win": 0.12552,
+     "p_top3": 0.48658
+    },
+    {
+     "boat": 5,
+     "p_win": 0.05044,
+     "p_top3": 0.28576
+    },
+    {
+     "boat": 6,
+     "p_win": 0.00694,
+     "p_top3": 0.08614
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.26595,
+     "raw_probability": 0.36262
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.15281,
+     "raw_probability": 0.16169
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.12291,
+     "raw_probability": 0.13156
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.10587,
+     "raw_probability": 0.11105
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.06977,
+     "raw_probability": 0.05963
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.05584,
+     "raw_probability": 0.04846
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.04864,
+     "raw_probability": 0.0409
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.03271,
+     "raw_probability": 0.02139
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.02859,
+     "raw_probability": 0.01813
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.0264,
+     "raw_probability": 0.01486
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.016,
+     "raw_probability": 0.00786
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.01596,
+     "raw_probability": 0.00638
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01254,
+     "raw_probability": 0.00539
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.00993,
+     "raw_probability": 0.00281
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00858,
+     "raw_probability": 0.00238
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00723,
+     "raw_probability": 0.00195
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.00593,
+     "raw_probability": 0.00103
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00562,
+     "raw_probability": 0.00087
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00502,
+     "raw_probability": 0.00072
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00369,
+     "raw_probability": 0.00032
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-09": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 9,
+   "closed_at": "2026-12-27 19:10:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4296,
+     "racer_class": 2
+    },
+    {
+     "boat": 2,
+     "racer_number": 4095,
+     "racer_class": 1
+    },
+    {
+     "boat": 3,
+     "racer_number": 5207,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 3978,
+     "racer_class": 2
+    },
+    {
+     "boat": 5,
+     "racer_number": 4081,
+     "racer_class": 3
+    },
+    {
+     "boat": 6,
+     "racer_number": 3722,
+     "racer_class": 3
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.37751,
+     "p_top3": 0.93225
+    },
+    {
+     "boat": 2,
+     "p_win": 0.25536,
+     "p_top3": 0.76935
+    },
+    {
+     "boat": 3,
+     "p_win": 0.15113,
+     "p_top3": 0.5101
+    },
+    {
+     "boat": 4,
+     "p_win": 0.15196,
+     "p_top3": 0.53418
+    },
+    {
+     "boat": 5,
+     "p_win": 0.05703,
+     "p_top3": 0.31775
+    },
+    {
+     "boat": 6,
+     "p_win": 0.00702,
+     "p_top3": 0.09147
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-3",
+     "probability": 0.21518,
+     "raw_probability": 0.26499
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.21518,
+     "raw_probability": 0.26674
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.12271,
+     "raw_probability": 0.13186
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.09018,
+     "raw_probability": 0.08931
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.08027,
+     "raw_probability": 0.0697
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.05147,
+     "raw_probability": 0.04376
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.05147,
+     "raw_probability": 0.04406
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.03266,
+     "raw_probability": 0.02326
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.03266,
+     "raw_probability": 0.02342
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.01945,
+     "raw_probability": 0.01184
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.01858,
+     "raw_probability": 0.01046
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.01252,
+     "raw_probability": 0.0051
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.01252,
+     "raw_probability": 0.00514
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00992,
+     "raw_probability": 0.00273
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.0088,
+     "raw_probability": 0.00272
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.00722,
+     "raw_probability": 0.00169
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00592,
+     "raw_probability": 0.00091
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00592,
+     "raw_probability": 0.00138
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00369,
+     "raw_probability": 0.00046
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00369,
+     "raw_probability": 0.00046
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-10": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 10,
+   "closed_at": "2026-12-27 19:42:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4174,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 4120,
+     "racer_class": 2
+    },
+    {
+     "boat": 3,
+     "racer_number": 4727,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 4906,
+     "racer_class": 2
+    },
+    {
+     "boat": 5,
+     "racer_number": 5384,
+     "racer_class": 4
+    },
+    {
+     "boat": 6,
+     "racer_number": 5216,
+     "racer_class": 1
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.44191,
+     "p_top3": 0.9498
+    },
+    {
+     "boat": 2,
+     "p_win": 0.20567,
+     "p_top3": 0.61821
+    },
+    {
+     "boat": 3,
+     "p_win": 0.11196,
+     "p_top3": 0.4653
+    },
+    {
+     "boat": 4,
+     "p_win": 0.16841,
+     "p_top3": 0.57724
+    },
+    {
+     "boat": 5,
+     "p_win": 0.01131,
+     "p_top3": 0.06259
+    },
+    {
+     "boat": 6,
+     "p_win": 0.06074,
+     "p_top3": 0.37307
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-4",
+     "probability": 0.2246,
+     "raw_probability": 0.3103
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.15965,
+     "raw_probability": 0.19021
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.14855,
+     "raw_probability": 0.14549
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.09838,
+     "raw_probability": 0.09697
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.08055,
+     "raw_probability": 0.07399
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.05165,
+     "raw_probability": 0.04487
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.0488,
+     "raw_probability": 0.04135
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.03219,
+     "raw_probability": 0.02112
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.02864,
+     "raw_probability": 0.01716
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.01952,
+     "raw_probability": 0.01302
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.01952,
+     "raw_probability": 0.01306
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.01864,
+     "raw_probability": 0.01011
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.01603,
+     "raw_probability": 0.0079
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.01093,
+     "raw_probability": 0.00374
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.01093,
+     "raw_probability": 0.00398
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.0086,
+     "raw_probability": 0.0023
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.00725,
+     "raw_probability": 0.00179
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00594,
+     "raw_probability": 0.00091
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00594,
+     "raw_probability": 0.00117
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.0037,
+     "raw_probability": 0.00056
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-11": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 11,
+   "closed_at": "2026-12-27 20:12:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 4532,
+     "racer_class": 1
+    },
+    {
+     "boat": 2,
+     "racer_number": 3557,
+     "racer_class": 1
+    },
+    {
+     "boat": 3,
+     "racer_number": 4303,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5309,
+     "racer_class": 3
+    },
+    {
+     "boat": 5,
+     "racer_number": 5055,
+     "racer_class": 2
+    },
+    {
+     "boat": 6,
+     "racer_number": 4363,
+     "racer_class": 2
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.44165,
+     "p_top3": 0.92501
+    },
+    {
+     "boat": 2,
+     "p_win": 0.19261,
+     "p_top3": 0.65517
+    },
+    {
+     "boat": 3,
+     "p_win": 0.12009,
+     "p_top3": 0.50076
+    },
+    {
+     "boat": 4,
+     "p_win": 0.13779,
+     "p_top3": 0.26973
+    },
+    {
+     "boat": 5,
+     "p_win": 0.09235,
+     "p_top3": 0.4049
+    },
+    {
+     "boat": 6,
+     "p_win": 0.01551,
+     "p_top3": 0.27573
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-2-4",
+     "probability": 0.17514,
+     "raw_probability": 0.2213
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.15023,
+     "raw_probability": 0.18816
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.13452,
+     "raw_probability": 0.13955
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.11442,
+     "raw_probability": 0.1227
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.08515,
+     "raw_probability": 0.09083
+    },
+    {
+     "combination": "1-3-5",
+     "probability": 0.0832,
+     "raw_probability": 0.07705
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.04013,
+     "raw_probability": 0.03229
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.03084,
+     "raw_probability": 0.02151
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.03084,
+     "raw_probability": 0.024
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.02759,
+     "raw_probability": 0.02044
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.02325,
+     "raw_probability": 0.01393
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.02325,
+     "raw_probability": 0.01356
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.01837,
+     "raw_probability": 0.0118
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.01605,
+     "raw_probability": 0.0087
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.01028,
+     "raw_probability": 0.0037
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.00937,
+     "raw_probability": 0.00315
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00809,
+     "raw_probability": 0.00234
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00713,
+     "raw_probability": 0.00209
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00655,
+     "raw_probability": 0.00156
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00559,
+     "raw_probability": 0.00133
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  },
+  "24-12": {
+   "date": "2026-12-27",
+   "stadium_id": "24",
+   "race_number": 12,
+   "closed_at": "2026-12-27 20:42:00",
+   "entry_source": "v1",
+   "entries": [
+    {
+     "boat": 1,
+     "racer_number": 5334,
+     "racer_class": 3
+    },
+    {
+     "boat": 2,
+     "racer_number": 4714,
+     "racer_class": 3
+    },
+    {
+     "boat": 3,
+     "racer_number": 4317,
+     "racer_class": 3
+    },
+    {
+     "boat": 4,
+     "racer_number": 5380,
+     "racer_class": 4
+    },
+    {
+     "boat": 5,
+     "racer_number": 4190,
+     "racer_class": 4
+    },
+    {
+     "boat": 6,
+     "racer_number": 5495,
+     "racer_class": 4
+    }
+   ],
+   "boats": [
+    {
+     "boat": 1,
+     "p_win": 0.29672,
+     "p_top3": 0.63027
+    },
+    {
+     "boat": 2,
+     "p_win": 0.20914,
+     "p_top3": 0.69439
+    },
+    {
+     "boat": 3,
+     "p_win": 0.2664,
+     "p_top3": 0.69412
+    },
+    {
+     "boat": 4,
+     "p_win": 0.00562,
+     "p_top3": 0.08346
+    },
+    {
+     "boat": 5,
+     "p_win": 0.21876,
+     "p_top3": 0.73482
+    },
+    {
+     "boat": 6,
+     "p_win": 0.00337,
+     "p_top3": 0.04385
+    }
+   ],
+   "predictions": [
+    {
+     "combination": "1-3-5",
+     "probability": 0.24662,
+     "raw_probability": 0.29543
+    },
+    {
+     "combination": "1-2-3",
+     "probability": 0.23709,
+     "raw_probability": 0.27808
+    },
+    {
+     "combination": "1-2-5",
+     "probability": 0.20438,
+     "raw_probability": 0.20987
+    },
+    {
+     "combination": "2-3-5",
+     "probability": 0.17531,
+     "raw_probability": 0.17784
+    },
+    {
+     "combination": "1-3-4",
+     "probability": 0.01379,
+     "raw_probability": 0.00582
+    },
+    {
+     "combination": "1-4-5",
+     "probability": 0.013,
+     "raw_probability": 0.00438
+    },
+    {
+     "combination": "1-2-4",
+     "probability": 0.012,
+     "raw_probability": 0.00412
+    },
+    {
+     "combination": "3-4-5",
+     "probability": 0.012,
+     "raw_probability": 0.00371
+    },
+    {
+     "combination": "2-3-4",
+     "probability": 0.011,
+     "raw_probability": 0.00349
+    },
+    {
+     "combination": "1-3-6",
+     "probability": 0.011,
+     "raw_probability": 0.00348
+    },
+    {
+     "combination": "2-4-5",
+     "probability": 0.0097,
+     "raw_probability": 0.00264
+    },
+    {
+     "combination": "1-5-6",
+     "probability": 0.0097,
+     "raw_probability": 0.00262
+    },
+    {
+     "combination": "1-2-6",
+     "probability": 0.00944,
+     "raw_probability": 0.00246
+    },
+    {
+     "combination": "2-3-6",
+     "probability": 0.00832,
+     "raw_probability": 0.00209
+    },
+    {
+     "combination": "3-5-6",
+     "probability": 0.00832,
+     "raw_probability": 0.00222
+    },
+    {
+     "combination": "2-5-6",
+     "probability": 0.00796,
+     "raw_probability": 0.00158
+    },
+    {
+     "combination": "1-4-6",
+     "probability": 0.00264,
+     "raw_probability": 5e-05
+    },
+    {
+     "combination": "3-4-6",
+     "probability": 0.00264,
+     "raw_probability": 4e-05
+    },
+    {
+     "combination": "2-4-6",
+     "probability": 0.00255,
+     "raw_probability": 3e-05
+    },
+    {
+     "combination": "4-5-6",
+     "probability": 0.00255,
+     "raw_probability": 3e-05
+    }
+   ],
+   "strategy_tickets": [],
+   "tracked_tickets": {
+    "S1": [],
+    "S2": [],
+    "S3": [
+     "2-3-5"
+    ],
+    "S4": [
+     "1"
+    ]
+   },
+   "prediction_kind": "night",
+   "predicted_at": "2026-12-27T04:40:02+09:00",
+   "model_id": "a5bd2ca26030-4d0dee2f4bb2"
+  }
+ },
+ "updated_at": "2026-12-27T04:40:02+09:00",
+ "model": {
+  "model_id": "a5bd2ca26030-4d0dee2f4bb2",
+  "trained_at": "2026-12-27T04:39:52+09:00",
+  "train_rows": 124768,
+  "train_last_date": "2026-12-26",
+  "train_days": 997
+ },
+ "calibration": {
+  "method": "harville_from_p_win+isotonic",
+  "created_at": "2026-11-18T14:14:50+00:00",
+  "fit_period": [
+   "2024-02-03",
+   "2026-11-17"
+  ]
+ }
+}

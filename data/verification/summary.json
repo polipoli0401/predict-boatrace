@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T06:55:54+09:00",
- "period": "2026-10-19 .. 2026-12-29",
+ "generated_at": "2026-12-31T06:39:01+09:00",
+ "period": "2026-10-19 .. 2026-12-30",
  "by_stadium": {
   "18": {
    "races": 474,
@@ -28,8 +28,8 @@
    ]
   },
   "21": {
-   "races": 443,
-   "model_log_loss": 2.3175,
+   "races": 455,
+   "model_log_loss": 2.3202,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -39,17 +39,17 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 338,
-    "tickets": 614,
+    "candidate_races": 348,
+    "tickets": 629,
     "hits": 32,
-    "hit_rate": 9.5,
-    "roi": 71.6,
-    "mean_expected_return": 178.6
+    "hit_rate": 9.2,
+    "roi": 69.9,
+    "mean_expected_return": 178.5
    },
-   "market_compared_races": 419,
+   "market_compared_races": 431,
    "log_loss_model_vs_market": [
-    2.3147,
-    2.1728
+    2.32,
+    2.1776
    ]
   },
   "24": {
@@ -64,22 +64,22 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 368,
-    "tickets": 611,
-    "hits": 35,
+    "candidate_races": 379,
+    "tickets": 629,
+    "hits": 36,
     "hit_rate": 9.5,
-    "roi": 98.2,
-    "mean_expected_return": 178.5
+    "roi": 97.6,
+    "mean_expected_return": 178.9
    },
-   "market_compared_races": 517,
+   "market_compared_races": 529,
    "log_loss_model_vs_market": [
-    2.3224,
-    2.2204
+    2.3201,
+    2.217
    ]
   },
   "all": {
-   "races": 1446,
-   "model_log_loss": 2.3255,
+   "races": 1458,
+   "model_log_loss": 2.3263,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -89,16 +89,16 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 1051,
-    "tickets": 1823,
-    "hits": 97,
-    "hit_rate": 9.2,
-    "roi": 84.0,
-    "mean_expected_return": 179.1
+    "candidate_races": 1072,
+    "tickets": 1856,
+    "hits": 98,
+    "hit_rate": 9.1,
+    "roi": 83.2,
+    "mean_expected_return": 179.2
    },
-   "market_compared_races": 1410,
+   "market_compared_races": 1434,
    "log_loss_model_vs_market": [
-    2.3257,
+    2.3264,
     2.2046
    ]
   }
@@ -106,39 +106,39 @@
  "calibration": [
   {
    "bin": "(0.0, 0.02]",
-   "n": 12866,
+   "n": 12964,
    "predicted": 0.0105,
-   "observed": 0.0075
+   "observed": 0.0074
   },
   {
    "bin": "(0.02, 0.05]",
-   "n": 7097,
-   "predicted": 0.0339,
-   "observed": 0.0283
+   "n": 7159,
+   "predicted": 0.034,
+   "observed": 0.0285
   },
   {
    "bin": "(0.05, 0.1]",
-   "n": 4474,
+   "n": 4516,
    "predicted": 0.0737,
    "observed": 0.0751
   },
   {
    "bin": "(0.1, 0.15]",
-   "n": 2232,
+   "n": 2251,
    "predicted": 0.1267,
-   "observed": 0.1295
+   "observed": 0.1297
   },
   {
    "bin": "(0.15, 0.2]",
-   "n": 1225,
+   "n": 1239,
    "predicted": 0.1693,
-   "observed": 0.1894
+   "observed": 0.1889
   },
   {
    "bin": "(0.2, 0.3]",
-   "n": 919,
-   "predicted": 0.233,
-   "observed": 0.2688
+   "n": 924,
+   "predicted": 0.2329,
+   "observed": 0.2684
   },
   {
    "bin": "(0.3, 0.5]",
@@ -157,13 +157,13 @@
   "S1": {
    "name": "Favourite trio, 1 ticket (top win prob 30-40%, gap >= 20%)",
    "frozen_at": "2026-11-20",
-   "period": "2026-11-21 .. 2026-12-24",
-   "races": 12,
-   "tickets": 12,
+   "period": "2026-11-21 .. 2026-12-30",
+   "races": 13,
+   "tickets": 13,
    "hits": 3,
-   "invest": 1200,
+   "invest": 1300,
    "return": 1310,
-   "roi": 109.2,
+   "roi": 100.8,
    "roi_ci95": null,
    "past_evidence": {
     "selection_roi": 145.2,
@@ -175,13 +175,13 @@
   "S2": {
    "name": "Top-3 by P(top-3) box, 1 ticket (top win prob 30-40%, gap >= 20%)",
    "frozen_at": "2026-11-20",
-   "period": "2026-11-21 .. 2026-12-24",
-   "races": 12,
-   "tickets": 12,
+   "period": "2026-11-21 .. 2026-12-30",
+   "races": 13,
+   "tickets": 13,
    "hits": 3,
-   "invest": 1200,
+   "invest": 1300,
    "return": 1370,
-   "roi": 114.2,
+   "roi": 105.4,
    "roi_ci95": null,
    "past_evidence": {
     "selection_roi": 131.5,
@@ -211,16 +211,16 @@
   "S4": {
    "name": "Win bet on the model's top boat when it is not the market favourite",
    "frozen_at": "2026-11-20",
-   "period": "2026-11-20 .. 2026-12-28",
-   "races": 142,
-   "tickets": 142,
+   "period": "2026-11-20 .. 2026-12-29",
+   "races": 145,
+   "tickets": 145,
    "hits": 54,
-   "invest": 14200,
+   "invest": 14500,
    "return": 16080,
-   "roi": 113.2,
+   "roi": 110.9,
    "roi_ci95": [
-    86.9,
-    144.2
+    84.3,
+    137.7
    ],
    "past_evidence": {
     "selection_roi": 115.7,

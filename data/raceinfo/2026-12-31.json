@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "updated_at": "2026-12-31T15:03:49+09:00",
+ "updated_at": "2026-12-31T23:21:39+09:00",
  "races": {
   "18-01": {
    "stadium_id": "18",
@@ -616,9 +616,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-02": {
    "stadium_id": "24",
@@ -634,9 +641,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-03": {
    "stadium_id": "24",
@@ -652,9 +666,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-04": {
    "stadium_id": "24",
@@ -670,9 +691,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-05": {
    "stadium_id": "24",
@@ -688,9 +716,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-06": {
    "stadium_id": "24",
@@ -706,9 +741,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-07": {
    "stadium_id": "24",
@@ -724,14 +766,21 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-08": {
    "stadium_id": "24",
    "race_number": 8,
-   "closed_at": "2026-12-31 20:53:00",
+   "closed_at": "2026-12-31 20:59:00",
    "entrants": {
     "1": 4822,
     "2": 3576,
@@ -742,14 +791,21 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-09": {
    "stadium_id": "24",
    "race_number": 9,
-   "closed_at": "2026-12-31 21:16:00",
+   "closed_at": "2026-12-31 21:25:00",
    "entrants": {
     "1": 3871,
     "2": 5335,
@@ -760,14 +816,21 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-10": {
    "stadium_id": "24",
    "race_number": 10,
-   "closed_at": "2026-12-31 21:39:00",
+   "closed_at": "2026-12-31 21:51:00",
    "entrants": {
     "1": 3473,
     "2": 3777,
@@ -778,14 +841,21 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-11": {
    "stadium_id": "24",
    "race_number": 11,
-   "closed_at": "2026-12-31 22:02:00",
+   "closed_at": "2026-12-31 22:18:00",
    "entrants": {
     "1": 3779,
     "2": 4352,
@@ -795,15 +865,21 @@
     "6": 4241
    },
    "entry_status": "Received",
-   "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "entry_note": "No exhibition for boat 3 (possibly scratched)",
+   "exhibition_boats": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   },
   "24-12": {
    "stadium_id": "24",
    "race_number": 12,
-   "closed_at": "2026-12-31 22:25:00",
+   "closed_at": "2026-12-31 22:43:00",
    "entrants": {
     "1": 4315,
     "2": 4695,
@@ -814,9 +890,16 @@
    },
    "entry_status": "Received",
    "entry_note": null,
-   "exhibition_boats": [],
-   "exhibition_status": "Not yet",
-   "finished": false
+   "exhibition_boats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "exhibition_status": "Received",
+   "finished": true
   }
  }
 }

@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-01T06:31:40+09:00",
- "period": "2026-10-19 .. 2026-12-31",
+ "generated_at": "2027-01-02T06:49:10+09:00",
+ "period": "2026-10-19 .. 2027-01-01",
  "by_stadium": {
   "18": {
-   "races": 486,
-   "model_log_loss": 2.3511,
+   "races": 498,
+   "model_log_loss": 2.3586,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -14,22 +14,22 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 345,
-    "tickets": 598,
-    "hits": 30,
+    "candidate_races": 355,
+    "tickets": 617,
+    "hits": 31,
     "hit_rate": 8.7,
-    "roi": 82.1,
-    "mean_expected_return": 180.1
+    "roi": 82.0,
+    "mean_expected_return": 180.2
    },
-   "market_compared_races": 474,
+   "market_compared_races": 486,
    "log_loss_model_vs_market": [
-    2.3391,
-    2.2155
+    2.3511,
+    2.2238
    ]
   },
   "21": {
-   "races": 466,
-   "model_log_loss": 2.3211,
+   "races": 478,
+   "model_log_loss": 2.3238,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -39,22 +39,22 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 360,
-    "tickets": 647,
-    "hits": 35,
-    "hit_rate": 9.7,
-    "roi": 74.7,
-    "mean_expected_return": 178.6
+    "candidate_races": 370,
+    "tickets": 662,
+    "hits": 37,
+    "hit_rate": 10.0,
+    "roi": 77.3,
+    "mean_expected_return": 178.5
    },
-   "market_compared_races": 443,
+   "market_compared_races": 454,
    "log_loss_model_vs_market": [
-    2.3227,
-    2.1832
+    2.3236,
+    2.1867
    ]
   },
   "24": {
-   "races": 541,
-   "model_log_loss": 2.3139,
+   "races": 553,
+   "model_log_loss": 2.3121,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -64,22 +64,22 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 379,
-    "tickets": 629,
-    "hits": 36,
+    "candidate_races": 388,
+    "tickets": 645,
+    "hits": 37,
     "hit_rate": 9.5,
-    "roi": 97.6,
-    "mean_expected_return": 178.9
+    "roi": 96.7,
+    "mean_expected_return": 179.5
    },
-   "market_compared_races": 529,
+   "market_compared_races": 541,
    "log_loss_model_vs_market": [
-    2.3201,
-    2.217
+    2.3139,
+    2.2079
    ]
   },
   "all": {
-   "races": 1493,
-   "model_log_loss": 2.3282,
+   "races": 1529,
+   "model_log_loss": 2.3309,
    "candidate_races": 0,
    "tickets": 0,
    "hits": 0,
@@ -89,62 +89,62 @@
    "roi": null,
    "mean_expected_return": null,
    "closing_rule": {
-    "candidate_races": 1084,
-    "tickets": 1874,
-    "hits": 101,
-    "hit_rate": 9.3,
-    "roi": 84.8,
-    "mean_expected_return": 179.2
+    "candidate_races": 1113,
+    "tickets": 1924,
+    "hits": 105,
+    "hit_rate": 9.4,
+    "roi": 85.3,
+    "mean_expected_return": 179.3
    },
-   "market_compared_races": 1446,
+   "market_compared_races": 1481,
    "log_loss_model_vs_market": [
-    2.3271,
-    2.2061
+    2.3291,
+    2.2066
    ]
   }
  },
  "calibration": [
   {
    "bin": "(0.0, 0.02]",
-   "n": 13264,
+   "n": 13559,
    "predicted": 0.0105,
-   "observed": 0.0075
+   "observed": 0.0074
   },
   {
    "bin": "(0.02, 0.05]",
-   "n": 7345,
+   "n": 7532,
    "predicted": 0.0339,
-   "observed": 0.0282
+   "observed": 0.0283
   },
   {
    "bin": "(0.05, 0.1]",
-   "n": 4621,
+   "n": 4751,
    "predicted": 0.0737,
-   "observed": 0.0753
+   "observed": 0.076
   },
   {
    "bin": "(0.1, 0.15]",
-   "n": 2307,
+   "n": 2374,
    "predicted": 0.1266,
-   "observed": 0.13
+   "observed": 0.1318
   },
   {
    "bin": "(0.15, 0.2]",
-   "n": 1266,
-   "predicted": 0.1692,
-   "observed": 0.1896
+   "n": 1281,
+   "predicted": 0.1693,
+   "observed": 0.1889
   },
   {
    "bin": "(0.2, 0.3]",
-   "n": 947,
-   "predicted": 0.233,
-   "observed": 0.2672
+   "n": 971,
+   "predicted": 0.2328,
+   "observed": 0.2626
   },
   {
    "bin": "(0.3, 0.5]",
-   "n": 109,
-   "predicted": 0.3381,
-   "observed": 0.4128
+   "n": 111,
+   "predicted": 0.3382,
+   "observed": 0.4054
   },
   {
    "bin": "(0.5, 1.0]",
@@ -193,13 +193,13 @@
   "S3": {
    "name": "Omura only: top-3 by P(top-3) box, 1 ticket (top win prob 20-30%)",
    "frozen_at": "2026-11-20",
-   "period": "2026-11-20 .. 2026-12-27",
-   "races": 11,
-   "tickets": 11,
+   "period": "2026-11-20 .. 2027-01-01",
+   "races": 13,
+   "tickets": 13,
    "hits": 2,
-   "invest": 1100,
+   "invest": 1300,
    "return": 800,
-   "roi": 72.7,
+   "roi": 61.5,
    "roi_ci95": null,
    "past_evidence": {
     "selection_roi": 100.6,
@@ -211,16 +211,16 @@
   "S4": {
    "name": "Win bet on the model's top boat when it is not the market favourite",
    "frozen_at": "2026-11-20",
-   "period": "2026-11-20 .. 2026-12-30",
-   "races": 146,
-   "tickets": 146,
-   "hits": 54,
-   "invest": 14600,
-   "return": 16080,
-   "roi": 110.1,
+   "period": "2026-11-20 .. 2026-12-31",
+   "races": 152,
+   "tickets": 152,
+   "hits": 56,
+   "invest": 15200,
+   "return": 16940,
+   "roi": 111.4,
    "roi_ci95": [
-    83.6,
-    138.6
+    85.7,
+    140.1
    ],
    "past_evidence": {
     "selection_roi": 115.7,

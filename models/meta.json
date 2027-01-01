@@ -1,8 +1,8 @@
 {
- "trained_at": "2027-01-01T06:31:26+09:00",
- "train_rows": 125488,
- "train_days": 1002,
- "train_last_date": "2026-12-31",
+ "trained_at": "2027-01-02T06:48:50+09:00",
+ "train_rows": 125704,
+ "train_days": 1003,
+ "train_last_date": "2027-01-01",
  "features": [
   "stadium_id_num",
   "boat_number",
@@ -49,5 +49,5 @@
   "random_state": 42,
   "verbose": -1
  },
- "model_id": "3cd2383bc6fe-030c8e1c1415"
+ "model_id": "e0f8ad2e9540-43aef64a3bfa"
 }
